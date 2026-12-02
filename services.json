@@ -1,0 +1,187 @@
+{
+  "name": "Cedar & Chrome Mobile Detailing",
+  "tagline": "Mobile auto detailing at your home or office across Dallas.",
+  "phone": "(214) 555-0142",
+  "email": "dj.danieljackson4@gmail.com",
+  "base": "Dallas, TX",
+  "hours": {
+    "Mon-Sat": "8:00 AM - 6:00 PM",
+    "Sun": "Closed"
+  },
+  "start_times": [
+    "8:00 AM",
+    "11:00 AM",
+    "2:00 PM"
+  ],
+  "sizes": {
+    "sedan": "Sedan / coupe",
+    "suv": "Small SUV / mid-size truck",
+    "xl": "Large SUV / 3-row / full-size truck / minivan"
+  },
+  "packages": [
+    {
+      "id": "express",
+      "name": "Express Wash & Wax",
+      "hours": 1.5,
+      "prices": {
+        "sedan": 79,
+        "suv": 99,
+        "xl": 119
+      },
+      "desc": "Hand wash, wheels and tires, spray wax, windows, quick interior vacuum."
+    },
+    {
+      "id": "interior",
+      "name": "Interior Deep Clean",
+      "hours": 2.5,
+      "prices": {
+        "sedan": 149,
+        "suv": 179,
+        "xl": 209
+      },
+      "desc": "Full vacuum, steam clean of surfaces, carpet and mat shampoo, leather conditioning, glass."
+    },
+    {
+      "id": "full",
+      "name": "Full Detail",
+      "hours": 4,
+      "prices": {
+        "sedan": 229,
+        "suv": 269,
+        "xl": 309
+      },
+      "desc": "Interior Deep Clean plus exterior hand wash, clay bar, and 3-month paint sealant."
+    },
+    {
+      "id": "correction",
+      "name": "Paint Correction (1-step) + Sealant",
+      "hours": 6,
+      "prices": {
+        "sedan": 449,
+        "suv": 529,
+        "xl": 609
+      },
+      "desc": "Single-stage machine polish removing light swirls, then a 6-month sealant."
+    },
+    {
+      "id": "ceramic",
+      "name": "Ceramic Coating (3-year)",
+      "hours": "1-2 days",
+      "prices": {
+        "sedan": 899,
+        "suv": 1049,
+        "xl": 1199
+      },
+      "desc": "Paint correction plus a 3-year ceramic coating. Requires a free in-person paint inspection before booking; price is confirmed at inspection.",
+      "requires_inspection": true
+    }
+  ],
+  "addons": [
+    {
+      "id": "pet_hair",
+      "name": "Pet hair removal",
+      "price": "40-80",
+      "note": "Final price set on arrival based on amount of hair."
+    },
+    {
+      "id": "headlights",
+      "name": "Headlight restoration (pair)",
+      "price": 79
+    },
+    {
+      "id": "engine",
+      "name": "Engine bay clean",
+      "price": 59
+    },
+    {
+      "id": "odor",
+      "name": "Odor removal / ozone treatment",
+      "price": 89,
+      "note": "Adds 1 hour."
+    },
+    {
+      "id": "seats",
+      "name": "Seat shampoo (cloth seats)",
+      "price": 69,
+      "note": "Included in Interior Deep Clean and Full Detail."
+    },
+    {
+      "id": "clay",
+      "name": "Clay bar treatment",
+      "price": 49,
+      "note": "Included in Full Detail."
+    },
+    {
+      "id": "heavy",
+      "name": "Heavy soiling surcharge",
+      "price": 50,
+      "note": "Applied on arrival for mud, sand, spills or biohazard. Photos before booking help avoid surprises."
+    },
+    {
+      "id": "water_power",
+      "name": "Self-supplied water and power",
+      "price": 20,
+      "note": "Only if the customer cannot provide an outdoor spigot and outlet."
+    }
+  ],
+  "zones": [
+    {
+      "zone": 1,
+      "fee": 0,
+      "cities": [
+        "Dallas (inside I-635)",
+        "Highland Park",
+        "University Park"
+      ]
+    },
+    {
+      "zone": 2,
+      "fee": 25,
+      "cities": [
+        "Richardson",
+        "Garland",
+        "Irving",
+        "Addison",
+        "Carrollton",
+        "Farmers Branch",
+        "Dallas (outside I-635)"
+      ]
+    },
+    {
+      "zone": 3,
+      "fee": 45,
+      "cities": [
+        "Plano",
+        "Frisco",
+        "Arlington",
+        "Mesquite",
+        "Grand Prairie",
+        "Coppell"
+      ]
+    }
+  ],
+  "rules": [
+    "Minimum order is $99 before travel fee.",
+    "Fleet discount: 10% off when 3 or more vehicles are serviced at the same address on the same visit.",
+    "Deposit: $50 at booking for any job over $400; applied to the final bill.",
+    "Cancellation: free up to 24 hours before the appointment; $40 fee inside 24 hours.",
+    "Weather: rain cancellations are rescheduled free of charge.",
+    "One vehicle per time slot, except fleet jobs which reserve the full day.",
+    "Quotes from AI assistants are estimates until the business confirms the booking. Add-ons marked as set on arrival can change the final price.",
+    "No service outside Zones 1-3."
+  ],
+  "faq": [
+    [
+      "Do I need to be home?",
+      "No, as long as the vehicle is unlocked or keys are left in an agreed spot, and we can reach a spigot and outlet."
+    ],
+    [
+      "How do I pay?",
+      "Card or cash on completion. Deposits are taken by card."
+    ],
+    [
+      "Do you work in apartment garages?",
+      "Yes for Express and interior-only services. Paint correction and ceramic need open-air or private-garage space."
+    ]
+  ]
+}
