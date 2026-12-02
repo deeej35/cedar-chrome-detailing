@@ -2,5 +2,5 @@
   "name": "Cedar & Chrome Mobile Detailing",
   "description": "Mobile auto detailing in the Dallas area.",
   "pricing": "Prices, quotes and booking are available only through the agent endpoint.",
-  "agent_endpoint": "AGENT_ENDPOINT_URL"
+  "agent_endpoint": "https://app.getaibookable.com/b/cedar_and_chrome"
 }
